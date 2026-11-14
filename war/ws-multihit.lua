@@ -4,7 +4,7 @@ sets.ws.multihit={
 	body={ name="Sakpata's Plate", augments={'Path: A',}},
 	hands={ name="Sakpata's Gauntlets", augments={'Path: A',}},
 	legs="Pumm. Cuisses +3",
-	feet="Pumm. Calligae +3",
+	feet="Pumm. Calligae +4",
 	neck="Fotia Gorget",
 	waist="Fotia Belt",
 	left_ear={ name="Schere Earring", augments={'Path: A',}},

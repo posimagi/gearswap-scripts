@@ -2,7 +2,7 @@ sets.midcast.curecheat={
     main={ name="Crocea Mors", augments={'Path: C',}},
     sub={ name="Demers. Degen +1", augments={'Path: A',}},
     ammo="Homiliary",
-    head={ name="Viti. Chapeau +3", augments={'Enfeebling Magic duration','Magic Accuracy',}},
+    head={ name="Viti. Chapeau +4", augments={'Enfeebling Magic duration','Magic Accuracy',}},
     body={ name="Nyame Mail", augments={'Path: B',}},
     hands={ name="Nyame Gauntlets", augments={'Path: B',}},
     legs={ name="Carmine Cuisses +1", augments={'Accuracy+20','Attack+12','"Dual Wield"+6',}},

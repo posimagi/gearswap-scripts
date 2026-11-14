@@ -4,7 +4,7 @@ sets.tp={
 	body={ name="Sakpata's Plate", augments={'Path: A',}},
 	hands={ name="Sakpata's Gauntlets", augments={'Path: A',}},
 	legs={ name="Sakpata's Cuisses", augments={'Path: A',}},
-	feet="Pumm. Calligae +3",
+	feet="Pumm. Calligae +4",
 	neck={ name="War. Beads +2", augments={'Path: A',}},
 	waist={ name="Sailfi Belt +1", augments={'Path: A',}},
 	left_ear={ name="Schere Earring", augments={'Path: A',}},

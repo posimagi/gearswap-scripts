@@ -1,6 +1,6 @@
 sets.idle={
 	ammo="Homiliary",
-	head={ name="Viti. Chapeau +3", augments={'Enfeebling Magic duration','Magic Accuracy',}},
+	head={ name="Viti. Chapeau +4", augments={'Enfeebling Magic duration','Magic Accuracy',}},
 	body="Lethargy Sayon +3",
 	hands={ name="Nyame Gauntlets", augments={'Path: B',}},
 	legs="Carmine Cuisses +1",

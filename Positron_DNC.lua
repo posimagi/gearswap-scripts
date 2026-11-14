@@ -75,6 +75,29 @@ function get_sets()
 		"Exenterator",
 	}
 
+	-- Dictionary for weapon skill types
+	_WEAPON_SKILL_SETS = {}
+	if _ACCURACY_WS then
+		for i, ws in ipairs(_ACCURACY_WS) do
+			_WEAPON_SKILL_SETS[ws] = sets.ws.accuracy
+		end
+	end
+	if _CRITICAL_WS then
+		for i, ws in ipairs(_CRITICAL_WS) do
+			_WEAPON_SKILL_SETS[ws] = sets.ws.critical
+		end
+	end
+	if _MAGICAL_WS then
+		for i, ws in ipairs(_MAGICAL_WS) do
+			_WEAPON_SKILL_SETS[ws] = sets.ws.magical
+		end
+	end
+	if _MULTI_HIT_WS then
+		for i, ws in ipairs(_MULTI_HIT_WS) do
+			_WEAPON_SKILL_SETS[ws] = sets.ws.multihit
+		end
+	end
+
 	_AMINON = false
 
 	_REGAL_GLOVES = false
@@ -165,7 +188,7 @@ function precast(spell, position)
 end
 
 function midcast(spell)
-	if spell.cast_time > 0 then
+	if spell and spell.cast_time and spell.cast_time > 0 then
 		equip(sets.idle)
 	end
 end

@@ -4,7 +4,7 @@ sets.idle={
 	body={ name="Nyame Mail", augments={'Path: B',}},
 	hands={ name="Nyame Gauntlets", augments={'Path: B',}},
 	legs={ name="Nyame Flanchard", augments={'Path: B',}},
-	feet="Pill. Poulaines +3",
+	feet="Pill. Poulaines +4",
 	neck={ name="Asn. Gorget +2", augments={'Path: A',}},
 	waist="Engraved Belt",
     left_ear="Etiolation Earring",

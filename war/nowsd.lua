@@ -4,7 +4,7 @@ sets.nowsd={
     body={ name="Sakpata's Plate", augments={'Path: A',}},
     hands={ name="Sakpata's Gauntlets", augments={'Path: A',}},
     legs="Pumm. Cuisses +3",
-    feet="Pumm. Calligae +3",
+    feet="Pumm. Calligae +4",
     neck={ name="Loricate Torque +1", augments={'Path: A',}},
     waist="Engraved Belt",
     left_ear="Tuisto Earring",

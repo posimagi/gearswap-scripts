@@ -6,69 +6,70 @@ function get_sets()
 
 	include("common/job_change.lua")
 
-	include("all/dispelga.lua") -- sets.dispelga
-	include("all/impact.lua") -- sets.impact
-	include("all/midcast-aquaveil.lua") -- sets.midcast.aquaveil
-	include("all/obi.lua") -- sets.obi
-	include("all/orpheus.lua") -- sets.orpheus
-	include("all/quickmagic.lua") -- sets.quickmagic
-	include("all/th.lua") -- sets.th
+	include("all/dispelga.lua")                   -- sets.dispelga
+	include("all/impact.lua")                     -- sets.impact
+	include("all/midcast-aquaveil.lua")           -- sets.midcast.aquaveil
+	include("all/obi.lua")                        -- sets.obi
+	include("all/orpheus.lua")                    -- sets.orpheus
+	include("all/quickmagic.lua")                 -- sets.quickmagic
+	include("all/th.lua")                         -- sets.th
 
-	include("all/precast-enhancing.lua") -- sets.precast.enhancing
-	include("all/precast-stoneskin.lua") -- sets.precast.stoneskin
-	include("all/precast-utsusemi.lua") -- sets.precast.utsusemi
+	include("all/precast-enhancing.lua")          -- sets.precast.enhancing
+	include("all/precast-stoneskin.lua")          -- sets.precast.stoneskin
+	include("all/precast-utsusemi.lua")           -- sets.precast.utsusemi
 
-	include("all/midcast-stoneskin.lua") -- sets.midcast.stoneskin
+	include("all/midcast-stoneskin.lua")          -- sets.midcast.stoneskin
 
-	include("rdm/enspell.lua") -- sets.enspell
-	include("rdm/fastcast.lua") -- sets.fastcast
-	include("rdm/idle.lua") -- sets.idle
-	include("rdm/level60.lua") -- sets.level60
-	include("rdm/naked.lua") -- sets.naked
-	include("rdm/tp.lua") -- sets.tp
-	include("rdm/weapon.lua") -- sets.weapon
-	include("rdm/weapon-aeolianedge.lua") -- sets.weapon.aeolianedge
-	include("rdm/weapon-blackhalo.lua") -- sets.weapon.blackhalo
-	include("rdm/weapon-caliburnus.lua") -- sets.weapon.caliburnus
-	include("rdm/weapon-cure.lua") -- sets.weapon.cure
-	include("rdm/weapon-enspell.lua") -- sets.weapon.enspell
-	include("rdm/weapon-evisceration.lua") -- sets.weapon.evisceration
-	include("rdm/weapon-mpugandring.lua") -- sets.weapon.mpugandring
-	include("rdm/weapon-sanguineblade.lua") -- sets.weapon.sanguineblade
-	include("rdm/weapon-savageblade.lua") -- sets.weapon.savageblade
-	include("rdm/weapon-seraphblade.lua") -- sets.weapon.seraphblade
-	include("rdm/ws.lua") -- sets.ws
-	include("rdm/ws-dark.lua") -- sets.ws.dark
-	include("rdm/ws-magical.lua") -- sets.ws.magical
-	include("rdm/ws-multihit.lua") -- sets.ws.multihit
+	include("rdm/enspell.lua")                    -- sets.enspell
+	include("rdm/fastcast.lua")                   -- sets.fastcast
+	include("rdm/idle.lua")                       -- sets.idle
+	include("rdm/level60.lua")                    -- sets.level60
+	include("rdm/naked.lua")                      -- sets.naked
+	include("rdm/tp.lua")                         -- sets.tp
+	include("rdm/weapon.lua")                     -- sets.weapon
+	include("rdm/weapon-aeolianedge.lua")         -- sets.weapon.aeolianedge
+	include("rdm/weapon-blackhalo.lua")           -- sets.weapon.blackhalo
+	include("rdm/weapon-caliburnus.lua")          -- sets.weapon.caliburnus
+	include("rdm/weapon-cure.lua")                -- sets.weapon.cure
+	include("rdm/weapon-enspell.lua")             -- sets.weapon.enspell
+	include("rdm/weapon-evisceration.lua")        -- sets.weapon.evisceration
+	include("rdm/weapon-mpugandring.lua")         -- sets.weapon.mpugandring
+	include("rdm/weapon-sanguineblade.lua")       -- sets.weapon.sanguineblade
+	include("rdm/weapon-savageblade.lua")         -- sets.weapon.savageblade
+	include("rdm/weapon-seraphblade.lua")         -- sets.weapon.seraphblade
+	include("rdm/ws.lua")                         -- sets.ws
+	include("rdm/ws-dark.lua")                    -- sets.ws.dark
+	include("rdm/ws-magical.lua")                 -- sets.ws.magical
+	include("rdm/ws-multihit.lua")                -- sets.ws.multihit
 
-	include("rdm/precast-chainspell.lua") -- sets.precast.chainspell
-	include("rdm/precast-enfeebling.lua") -- sets.precast.enfeebling
-	include("rdm/precast-healing.lua") -- sets.precast.healing
-	include("rdm/precast-ra.lua") -- sets.precast.ra
+	include("rdm/precast-chainspell.lua")         -- sets.precast.chainspell
+	include("rdm/precast-enfeebling.lua")         -- sets.precast.enfeebling
+	include("rdm/precast-healing.lua")            -- sets.precast.healing
+	include("rdm/precast-ra.lua")                 -- sets.precast.ra
 
-	include("rdm/midcast-barspell.lua") -- sets.midcast.barspell
-	include("rdm/midcast-barstatus.lua") -- sets.midcast.barstatus
-	include("rdm/midcast-curecheat.lua") -- sets.midcast.curecheat
-	include("rdm/midcast-cursna.lua") -- sets.midcast.cursna
-	include("rdm/midcast-darkmagic.lua") -- sets.midcast.darkmagic
-	include("rdm/midcast-elemental.lua") -- sets.midcast.elemental
+	include("rdm/midcast-barspell.lua")           -- sets.midcast.barspell
+	include("rdm/midcast-barstatus.lua")          -- sets.midcast.barstatus
+	include("rdm/midcast-curecheat.lua")          -- sets.midcast.curecheat
+	include("rdm/midcast-cursna.lua")             -- sets.midcast.cursna
+	include("rdm/midcast-darkmagic.lua")          -- sets.midcast.darkmagic
+	include("rdm/midcast-elemental.lua")          -- sets.midcast.elemental
 	include("rdm/midcast-enfeeblingaccuracy.lua") -- sets.midcast.enfeeblingaccuracy
+	include("rdm/midcast-enfeeblingimmunobreak.lua") -- sets.midcast.enfeeblingimmunobreak
 	include("rdm/midcast-enfeeblingduration.lua") -- sets.midcast.enfeeblingduration
-	include("rdm/midcast-enfeeblingpotency.lua") -- sets.midcast.enfeeblingpotency
-	include("rdm/midcast-enhancing.lua") -- sets.midcast.enhancing
-	include("rdm/midcast-enhancingself.lua") -- sets.midcast.enhancingself
-	include("rdm/midcast-enhancingskill.lua") -- sets.midcast.enhancingskill
-	include("rdm/midcast-gain.lua") -- sets.midcast.gain
-	include("rdm/midcast-healing.lua") -- sets.midcast.healing
-	include("rdm/midcast-phalanx.lua") -- sets.midcast.phalanx
-	include("rdm/midcast-ra.lua") -- sets.midcast.ra
-	include("rdm/midcast-refresh.lua") -- sets.midcast.refresh
-	include("rdm/midcast-regen.lua") -- sets.midcast.regen
+	include("rdm/midcast-enfeeblingpotency.lua")  -- sets.midcast.enfeeblingpotency
+	include("rdm/midcast-enhancing.lua")          -- sets.midcast.enhancing
+	include("rdm/midcast-enhancingself.lua")      -- sets.midcast.enhancingself
+	include("rdm/midcast-enhancingskill.lua")     -- sets.midcast.enhancingskill
+	include("rdm/midcast-gain.lua")               -- sets.midcast.gain
+	include("rdm/midcast-healing.lua")            -- sets.midcast.healing
+	include("rdm/midcast-phalanx.lua")            -- sets.midcast.phalanx
+	include("rdm/midcast-ra.lua")                 -- sets.midcast.ra
+	include("rdm/midcast-refresh.lua")            -- sets.midcast.refresh
+	include("rdm/midcast-regen.lua")              -- sets.midcast.regen
 
-	include("func/buffactive_enspell.lua") -- buffactive_enspell()
-	include("func/haste_amount.lua") -- haste_amount()
-	include("func/obi_check.lua") -- obi_check()
+	include("func/buffactive_enspell.lua")        -- buffactive_enspell()
+	include("func/haste_amount.lua")              -- haste_amount()
+	include("func/obi_check.lua")                 -- obi_check()
 
 	_VARIABLE_POTENCY = T {
 		"Addle",
@@ -78,7 +79,6 @@ function get_sets()
 		"Distract III",
 		"Frazzle",
 		"Frazzle III",
-		"Gravity",
 		"Gravity II",
 		"Paralyze II",
 		"Poison",
@@ -87,12 +87,18 @@ function get_sets()
 		"Slow II",
 	}
 
-	_ACCURACY_SPELLS = T{
+	_IMMUNOBREAK_SPELLS = T {
 		"Blind",
+		"Gravity",
+		"Paralyze",
+		"Sleep II",  -- FIXME: only for Oathsworn Blade
+		"Sleepga II",  -- FIXME: only for Oathsworn Blade
+		"Slow",
+	}
+
+	_ACCURACY_SPELLS = T {
 		"Distract II",
 		"Frazzle II",
-		"Paralyze",
-		"Slow",
 	}
 
 	_DARK_WS = T {
@@ -149,7 +155,7 @@ function get_sets()
 		-- sets.enspell = sets.tp
 	end
 
-	send_command(macrobook_cmd..porter_cmd..lockstyle_cmd)
+	send_command(macrobook_cmd .. porter_cmd .. lockstyle_cmd)
 end
 
 function sub_job_change(new, old)
@@ -229,6 +235,8 @@ function midcast(spell)
 			equip(sets.midcast.enfeeblingduration, sets.th)
 		elseif _VARIABLE_POTENCY:contains(spell.name) then
 			equip(sets.midcast.enfeeblingpotency)
+		elseif _IMMUNOBREAK_SPELLS:contains(spell.name) then
+			equip(sets.midcast.enfeeblingimmunobreak)
 		elseif _ACCURACY_SPELLS:contains(spell.name) then
 			equip(sets.midcast.enfeeblingaccuracy)
 		else
@@ -255,9 +263,9 @@ function midcast(spell)
 				equip(sets.midcast.phalanx)
 			end
 		elseif spell.english:contains("Refresh") then
-				equip(sets.midcast.refresh)
+			equip(sets.midcast.refresh)
 		elseif spell.english:contains("Regen") then
-				equip(sets.midcast.regen)
+			equip(sets.midcast.regen)
 		elseif spell.english:contains("Stoneskin") then
 			equip(sets.midcast.stoneskin)
 		elseif spell.english:contains("Temper") then

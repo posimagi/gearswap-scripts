@@ -1,9 +1,9 @@
 sets.midcast.enfeeblingpotency={
 	ammo="Regal Gem",
-	head={ name="Viti. Chapeau +3", augments={'Enfeebling Magic duration','Magic Accuracy',}},
+	head={ name="Viti. Chapeau +4", augments={'Enfeebling Magic duration','Magic Accuracy',}},
 	body="Lethargy Sayon +3",
 	hands="Leth. Ganth. +3",
-	legs={ name="Chironic Hose", augments={'Mag. Acc.+22 "Mag.Atk.Bns."+22','MND+12','Mag. Acc.+10','"Mag.Atk.Bns."+1',}},
+	legs="Leth. Fuseau +3",
 	feet={ name="Vitiation Boots +4", augments={'Immunobreak Chance',}},
 	neck={ name="Dls. Torque +2", augments={'Path: A',}},
 	waist={ name="Obstin. Sash", augments={'Path: A',}},
