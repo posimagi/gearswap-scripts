@@ -46,10 +46,22 @@ function get_sets()
 
 	_MAGICAL_WS = T {
 		"Aeolian Edge",
+		"Blade: Ei",
 		"Cloudsplitter",
+		"Cyclone",
+		"Earth Crusher",
+		"Energy Drain",
+		"Freezebite",
 		"Gust Slash",
+		"Raiden Thrust",
 		"Red Lotus Blade",
 		"Sanguine Blade",
+		"Seraph Blade",
+		"Seraph Strike",
+		"Shadow of Death",
+		"Sunburst",
+		"Tachi: Jinpu",
+		"Tachi: Koki",
 	}
 
 	_MULTI_HIT_WS = T {
@@ -110,7 +122,7 @@ function precast(spell, position)
 			equip(sets.nowsd)
 		elseif _OMEN_WS:contains(spell.english) then
 			equip(sets.nowsd)
-		elseif _MAGICAL_WS:contains(spell.english) or _RED_PROC_WS:contains(spell.english) then
+		elseif _MAGICAL_WS:contains(spell.english) then
 			equip(sets.ws.magical)
 			obi_check(spell)
 		elseif _MULTI_HIT_WS:contains(spell.english) then

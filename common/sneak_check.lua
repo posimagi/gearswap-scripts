@@ -1,5 +1,4 @@
 -- Sneak Check
--- Returns true if the action was cancelled.
 function sneak_check(spell)
     if spell.english ~= "Sneak" and spell.english ~= "Spectral Jig" then
         return false

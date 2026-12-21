@@ -273,7 +273,6 @@ end
 function self_command(command)
 	if command == "aminon" then
 		if _AMINON then
-			-- Leaving Aminon mode: restore the standard sets
 			include("dnc/idle.lua") -- sets.idle
 			include("dnc/tp.lua") -- sets.tp
 			include("dnc/tp-haste0.lua") -- sets.tp.haste0
@@ -285,7 +284,6 @@ function self_command(command)
 			_AMINON = false
 			add_to_chat("Standard sets equipped")
 		else
-			-- Entering Aminon mode: Regain sets only, no haste sets
 			include("dnc/aminon/idle.lua") -- sets.idle
 			include("dnc/aminon/tp.lua") -- sets.tp
 			if buffactive_movementspeed() then
