@@ -112,7 +112,7 @@ function precast(spell, position)
 			equip(sets.nowsd)
 		elseif _MAGICAL_WS:contains(spell.english) or _RED_PROC_WS:contains(spell.english) then
 			equip(sets.ws.magical)
-			obi_check(spell, sets.ws.magical)
+			obi_check(spell)
 		elseif _MULTI_HIT_WS:contains(spell.english) then
 			equip(sets.ws.multihit)
 		elseif _ACCURACY_WS:contains(spell.english) then

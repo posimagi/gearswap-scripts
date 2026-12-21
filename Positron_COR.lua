@@ -130,13 +130,13 @@ function precast(spell, position)
 			if ammo_check(spell) then return end
 			if _MAGICAL_RANGED_WS:contains(spell.english) then
 				equip(sets.ws.magical.ranged)
-				obi_check(spell, sets.ws.magical.ranged)
+				obi_check(spell)
 			elseif _PHYSICAL_RANGED_WS:contains(spell.english) then
 				equip(sets.ws.ranged)
 			end
 		elseif _MAGICAL_MELEE_WS:contains(spell.english) then
 			equip(sets.ws, sets.ws.magical)
-			obi_check(spell, sets.ws.magical)
+			obi_check(spell)
 		else
 			equip(sets.ws)
 			if _MULTI_HIT_WS:contains(spell.english) then
@@ -150,7 +150,7 @@ function precast(spell, position)
 		equip(sets.precast.phantomroll)
 	elseif spell.type == "CorsairShot" then
 		equip(sets.precast.quickdraw)
-		obi_check(spell, sets.precast.quickdraw)
+		obi_check(spell)
 	elseif spell.type == "JobAbility" then
 		if _AMMO_CONSUMING_ABILITIES:contains(spell.english) then
 			if ammo_check(spell) then return end

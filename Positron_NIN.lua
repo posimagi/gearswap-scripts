@@ -103,7 +103,7 @@ function precast(spell, position)
 		equip(sets.ws)
 		if _MAGICAL_WS:contains(spell.name) then
 			equip(sets.ws.magical)
-			obi_check(spell, sets.ws.magical)
+			obi_check(spell)
 		elseif _MULTI_HIT_WS:contains(spell.name) then
 			equip(sets.ws.multihit)
 		end
@@ -141,7 +141,7 @@ function midcast(spell)
 			end
 		elseif spell.english:contains("ton: ") then
 			equip(sets.midcast.elemental)
-			obi_check(spell, sets.midcast.elemental)
+			obi_check(spell)
 			if buffactive["Futae"] then
 				equip(sets.futae)
 			end

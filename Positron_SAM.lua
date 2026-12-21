@@ -89,10 +89,10 @@ function precast(spell, position)
 			equip(sets.ws.multihit)
 		elseif _MAGICAL_WS:contains(spell.english) then
 			equip(sets.ws.magical)
-			obi_check(spell, sets.ws.magical)
+			obi_check(spell)
 		elseif _HYBRID_WS:contains(spell.english) then
 			equip(sets.ws.hybrid)
-			obi_check(spell, sets.ws.hybrid)
+			obi_check(spell)
 		elseif _ACCURACY_WS:contains(spell.english) then
 			equip(sets.ws.accuracy)
 		elseif _RANGED_WS:contains(spell.english) then

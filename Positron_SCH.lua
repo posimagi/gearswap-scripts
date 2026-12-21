@@ -120,7 +120,7 @@ function precast(spell, position)
 		return
 	elseif spell.type == "WeaponSkill" then
 		equip(sets.ws)
-		obi_check(spell, sets.ws)
+		obi_check(spell)
 	elseif spell.type == "JobAbility" then
 		if spell.english:contains("Dark Arts") then
 			equip(sets.darkarts)
@@ -161,6 +161,7 @@ function midcast(spell)
 		return
 	elseif spell.skill == "Enfeebling Magic" then
 		equip(sets.midcast.enfeebling)
+		obi_check(spell)
 		if spell.english:contains("Dia") then
 			equip(sets.th)
 		end
@@ -187,10 +188,10 @@ function midcast(spell)
 		if spell.name:contains("Cursna") then
 			equip(sets.midcast.cursna)
 		end
-		obi_check(spell, sets.midcast.healing)
+		obi_check(spell)
 	elseif spell.skill == "Elemental Magic" then
 		equip(sets.midcast.elemental)
-		obi_check(spell, sets.midcast.elemental)
+		obi_check(spell)
 		if _TIER_ONE_NUKES:contains(spell.english) and (world.area:contains("Outer Ra'Kaznar [U") or world.area:contains("Walk of Echoes [P")) then
 			equip(sets.naked)
 			return
@@ -223,7 +224,7 @@ function midcast(spell)
 				equip(sets.klimaform)
 			end
 		end
-		obi_check(spell, sets.midcast.darkmagic)
+		obi_check(spell)
 	end
 end
 

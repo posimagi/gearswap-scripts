@@ -101,10 +101,10 @@ function precast(spell, position)
 		equip(sets.ws)
 		if _DARK_WS:contains(spell.english) then
 			equip(sets.ws.magical, sets.ws.dark)
-			obi_check(spell, sets.ws.magical)
+			obi_check(spell)
 		elseif _MAGICAL_WS:contains(spell.english) then
 			equip(sets.ws.magical)
-			obi_check(spell, sets.ws.magical)
+			obi_check(spell)
 		end
 	elseif spell.type == "JobAbility" then
 		if spell.english:contains("Bolster") then
@@ -161,7 +161,7 @@ function midcast(spell)
 		equip(sets.midcast.healing)
 	elseif spell.skill == "Elemental Magic" then
 		equip(sets.midcast.elemental)
-		obi_check(spell, sets.midcast.elemental)
+		obi_check(spell)
 		if spell.english:contains("Impact") then
 			equip(sets.impact)
 		elseif world.area:contains("Outer Ra'Kaznar [U") and

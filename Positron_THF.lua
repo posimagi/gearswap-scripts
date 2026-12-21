@@ -140,7 +140,7 @@ function precast(spell, position)
 			equip(sets.ws.accuracy)
 		elseif _MAGICAL_WS:contains(spell.name) then
 			equip(sets.ws.magical)
-			obi_check(spell, sets.ws.magical)
+			obi_check(spell)
 		elseif _MULTI_HIT_WS:contains(spell.name) then
 			equip(sets.ws.multihit)
 		end

@@ -153,7 +153,7 @@ function precast(spell, position)
 		equip(sets.ws)
 		if _MAGICAL_WS:contains(spell.english) then
 			equip(sets.ws.magical)
-			obi_check(spell, sets.ws.magical)
+			obi_check(spell)
 		end
 	elseif spell.type == "Step" then
 		equip(sets.ws.accuracy)

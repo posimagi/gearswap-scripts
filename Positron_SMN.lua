@@ -84,7 +84,7 @@ function precast(spell, position)
 		equip(sets.ws)
 		if _DARK_WS:contains(spell.english) then
 			equip(sets.ws.dark)
-			obi_check(spell, sets.ws.dark)
+			obi_check(spell)
 		end
 	end
 end

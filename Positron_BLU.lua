@@ -126,7 +126,7 @@ function midcast(spell)
 			elseif spell.english:contains("Entomb") then
 				equip(sets.midcast.earth)
 			end
-			obi_check(spell, sets.midcast.elemental)
+			obi_check(spell)
 		end
 		if buffactive["Diffusion"] then
 			equip(sets.precast.diffusion)

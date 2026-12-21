@@ -111,10 +111,10 @@ function precast(spell, position)
 		end
 		if _HYBRID_WS:contains(spell.english) then
 			equip(sets.ws.magical, sets.ws.hybrid, sets.orpheus)
-			obi_check(spell, sets.orpheus)
+			obi_check(spell)
 		elseif _MAGICAL_WS:contains(spell.english) then
 			equip(sets.ws.magical, sets.orpheus)
-			obi_check(spell, sets.orpheus)
+			obi_check(spell)
 		elseif _MULTI_HIT_WS:contains(spell.english) then
 			equip(sets.ws.multihit)
 		elseif _RANGED_REPLICATING_WS:contains(spell.english) then
