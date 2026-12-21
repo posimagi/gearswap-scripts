@@ -46,22 +46,17 @@ function get_sets()
 
 	_MAGICAL_WS = T {
 		"Aeolian Edge",
-		"Blade: Ei",
 		"Cloudsplitter",
 		"Cyclone",
 		"Earth Crusher",
 		"Energy Drain",
-		"Freezebite",
 		"Gust Slash",
 		"Raiden Thrust",
 		"Red Lotus Blade",
 		"Sanguine Blade",
 		"Seraph Blade",
 		"Seraph Strike",
-		"Shadow of Death",
-		"Sunburst",
 		"Tachi: Jinpu",
-		"Tachi: Koki",
 	}
 
 	_MULTI_HIT_WS = T {
