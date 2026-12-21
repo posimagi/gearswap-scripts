@@ -48,6 +48,11 @@ function get_sets()
 		"back"
 	}
 
+	_BLOODPACT_TYPE = T {
+		"BloodPactRage",
+		"BloodPactWard"
+	}
+
 	_DARK_WS = T {
 		"Cataclysm"
 	}
@@ -74,7 +79,7 @@ function precast(spell, position)
 	end
 
 	equip(sets.fastcast)
-	if spell.type == "BloodPactRage" or spell.type == "BloodPactWard" then
+	if _BLOODPACT_TYPE:contains(spell.type) then
 		equip(sets.midcast.summoning, sets.precast.bp)
 	elseif spell.skill == "Healing Magic" then
 		equip(sets.precast.healing)
@@ -114,7 +119,7 @@ end
 
 function aftercast(spell)
 	-- A completed blood pact is handled by pet_aftercast instead.
-	if spell.interrupted or (spell.type ~= "BloodPactRage" and spell.type ~= "BloodPactWard") then
+	if spell.interrupted or not _BLOODPACT_TYPE:contains(spell.type) then
 		if player.status == "Idle" then
 			equip(sets.idle)
 		elseif player.status == "Engaged" then

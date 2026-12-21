@@ -208,7 +208,7 @@ function aftercast(spell)
 		elseif haste_amount() == _HASTE_30 then
 			equip(sets.tp.haste30)
 		end
-		if buffactive_climacticflourish() then
+		if buffactive_climacticflourish() and not _AMINON then
 			equip(sets.climacticflourish)
 		end
 	end
@@ -222,7 +222,7 @@ function status_change(new, old)
 		elseif haste_amount() == _HASTE_30 then
 			equip(sets.tp.haste30)
 		end
-		if buffactive_climacticflourish() then
+		if buffactive_climacticflourish() and not _AMINON then
 			equip(sets.climacticflourish)
 		end
 	elseif new == "Idle" then
@@ -236,7 +236,9 @@ end
 function buff_change(name, gain, buff_details)
 	if name == "Climactic Flourish" then
 		if gain then
-			equip(sets.climacticflourish)
+			if not _AMINON then
+				equip(sets.climacticflourish)
+			end
 		else
 			if player.status == "Engaged" then
 				equip(sets.tp)
@@ -271,6 +273,7 @@ end
 function self_command(command)
 	if command == "aminon" then
 		if _AMINON then
+			-- Leaving Aminon mode: restore the standard sets
 			include("dnc/idle.lua") -- sets.idle
 			include("dnc/tp.lua") -- sets.tp
 			include("dnc/tp-haste0.lua") -- sets.tp.haste0
@@ -282,6 +285,7 @@ function self_command(command)
 			_AMINON = false
 			add_to_chat("Standard sets equipped")
 		else
+			-- Entering Aminon mode: Regain sets only, no haste sets
 			include("dnc/aminon/idle.lua") -- sets.idle
 			include("dnc/aminon/tp.lua") -- sets.tp
 			if buffactive_movementspeed() then

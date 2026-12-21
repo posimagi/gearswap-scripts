@@ -255,6 +255,12 @@ function buff_change(name, gain, buff_details)
 		if not gain then
 			if player.status == "Engaged" then
 				equip(sets.tp)
+				if buffactive_conspirator() then
+					equip(sets.conspirator)
+				end
+				if buffactive_sata() then
+					equip(sets.th)
+				end
 			else
 				equip(sets.idle)
 			end
