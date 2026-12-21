@@ -1,0 +1,16 @@
+sets.midcast.enfeeblingpotency={
+	main={ name="Bunzi's Rod", augments={'Path: A',}},
+	ammo="Regal Gem",
+	head={ name="Viti. Chapeau +4", augments={'Enfeebling Magic duration','Magic Accuracy',}},
+	body="Lethargy Sayon +3",
+	hands="Leth. Ganth. +3",
+	legs="Leth. Fuseau +3",
+	feet={ name="Vitiation Boots +4", augments={'Immunobreak Chance',}},
+	neck={ name="Dls. Torque +2", augments={'Path: A',}},
+	waist={ name="Obstin. Sash", augments={'Path: A',}},
+	left_ear="Regal Earring",
+	right_ear="Snotra Earring",
+	left_ring={ name="Metamor. Ring +1", augments={'Path: A',}},
+	right_ring="Kishar Ring",
+	back={ name="Sucellos's Cape", augments={'MND+20','Mag. Acc+20 /Mag. Dmg.+20','Mag. Acc.+10','Haste+10','Occ. inc. resist. to stat. ailments+10',}},
+}

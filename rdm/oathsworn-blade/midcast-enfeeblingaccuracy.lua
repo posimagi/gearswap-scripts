@@ -1,0 +1,17 @@
+sets.midcast.enfeeblingaccuracy={
+	main={ name="Bunzi's Rod", augments={'Path: A',}},
+	range="Ullr",
+	ammo="Beryllium Arrow",
+	head={ name="Viti. Chapeau +4", augments={'Enfeebling Magic duration','Magic Accuracy',}},
+	body="Atrophy Tabard +4",
+	hands="Leth. Ganth. +3",
+	legs="Atro. Tights +4",
+	feet={ name="Vitiation Boots +4", augments={'Immunobreak Chance',}},
+	neck={ name="Dls. Torque +2", augments={'Path: A',}},
+	waist={ name="Obstin. Sash", augments={'Path: A',}},
+	left_ear="Regal Earring",
+	right_ear="Snotra Earring",
+	left_ring={ name="Metamor. Ring +1", augments={'Path: A',}},
+	right_ring="Kishar Ring",
+	back="Null Shawl",
+}
