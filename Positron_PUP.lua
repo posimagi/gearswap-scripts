@@ -21,6 +21,13 @@ function get_sets()
 	send_command(macrobook_cmd..porter_cmd..lockstyle_cmd)
 end
 
+function equip_idle()
+	equip(sets.idle)
+	if pet.isvalid and pet.status == "Engaged" then
+		equip(sets.tp.pet)
+	end
+end
+
 function precast(spell, position)
 	-- WS Engaged Check
 	if spell.type == "WeaponSkill" and player.status ~= "Engaged" then
@@ -56,7 +63,7 @@ end
 
 function aftercast(spell)
 	if player.status == "Idle" then
-		equip(sets.idle)
+		equip_idle()
 	elseif player.status == "Engaged" then
 		equip(sets.tp)
 	end
@@ -66,6 +73,21 @@ function status_change(new, old)
 	if new == "Engaged" then
 		equip(sets.tp)
 	elseif new == "Idle" then
+		equip_idle()
+	end
+end
+
+function pet_status_change(new, old)
+	if player.status == "Idle" then
+		equip(sets.idle)
+		if new == "Engaged" then
+			equip(sets.tp.pet)
+		end
+	end
+end
+
+function pet_change(pet, gain)
+	if not gain and player.status == "Idle" then
 		equip(sets.idle)
 	end
 end

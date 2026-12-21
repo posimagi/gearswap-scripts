@@ -29,7 +29,7 @@ function get_sets()
 	include("drk/midcast-dreadspikes.lua") -- sets.midcast.dreadspikes
 	include("drk/midcast-elemental.lua") -- sets.midcast.elemental
 	include("drk/midcast-endark.lua") -- sets.midcast.endark
-	include("drk/midcast-impact.lua") -- sets.midcast.impact
+	include("drk/midcast-occultacumen.lua") -- sets.midcast.occultacumen
 
 	include("func/obi_check.lua") -- obi_check()
 
@@ -104,6 +104,8 @@ function precast(spell, position)
 			equip(sets.precast.lastresort)
 		elseif spell.english:contains("Nether Void") then
 			equip(sets.precast.nethervoid)
+		elseif spell.english:contains("Weapon Bash") then
+			equip(sets.precast.weaponbash)
 		end
 	elseif spell.skill == "Elemental Magic" then
 		if spell.english:contains("Impact") then
@@ -129,7 +131,7 @@ function midcast(spell)
 		equip(sets.midcast.elemental)
 		obi_check(spell)
 		if spell.english:contains("Impact") then
-			equip(sets.impact)
+			equip(sets.midcast.occultacumen, sets.impact)
 		end
 	end
 end

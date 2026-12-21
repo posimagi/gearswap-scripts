@@ -42,6 +42,7 @@ function get_sets()
 	include("rng/precast-ra-flurry.lua") -- sets.precast.ra.flurry
 	include("rng/precast-scavenge.lua") -- sets.precast.scavenge
 	include("rng/precast-shadowbind.lua") -- sets.precast.shadowbind
+	include("rng/precast-sharpshot.lua") -- sets.precast.sharpshot
 	include("rng/precast-waltzes.lua") -- sets.precast.waltzes
 
 	include("rng/midcast-barrage.lua") -- sets.midcast.barrage
@@ -133,6 +134,8 @@ function precast(spell, position)
 			equip(sets.precast.scavenge)
 		elseif spell.english:contains("Shadowbind") then
 			equip(sets.precast.shadowbind)
+		elseif spell.english:contains("Sharpshot") then
+			equip(sets.precast.sharpshot)
 		end
 	elseif spell.type == "Waltz" then
 		equip(sets.precast.waltzes)

@@ -14,6 +14,7 @@ function get_sets()
 	include("drg/ws.lua") -- sets.ws
 	include("drg/ws-singlehit.lua") -- sets.ws.singlehit
 
+	include("drg/precast-ancientcircle.lua") -- sets.precast['Ancient Circle']
 	include("drg/precast-angon.lua") -- sets.precast['Angon']
 	include("drg/precast-callwyvern.lua") -- sets.precast['Call Wyvern']
 	include("drg/precast-jump.lua") -- sets.precast['Jump'], sets.precast['High Jump'], sets.precast['Spirit Jump'], sets.precast['Soul Jump']

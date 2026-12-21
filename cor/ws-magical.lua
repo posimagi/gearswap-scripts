@@ -1,4 +1,5 @@
 sets.ws.magical={
+    ammo="Hauksbok Bullet",
 	head={ name="Nyame Helm", augments={'Path: B',}},
     body={ name="Lanun Frac +3", augments={'Enhances "Loaded Deck" effect',}},
     hands={ name="Nyame Gauntlets", augments={'Path: B',}},

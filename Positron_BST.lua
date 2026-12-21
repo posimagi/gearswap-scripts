@@ -58,6 +58,8 @@ function precast(spell, position)
 			equip(sets.ws.magical)
 			obi_check(spell)
 		end
+	elseif spell.english == "Spur" then
+		equip(sets.precast.spur)
 	elseif spell.type == "JobAbility" then
 		if spell.english:contains("Call Beast") or spell.english:contains("Bestial Loyalty") then
 			equip(sets.precast.callbeast)

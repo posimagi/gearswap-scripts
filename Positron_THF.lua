@@ -15,7 +15,6 @@ function get_sets()
 	include("thf/domain.lua") -- sets.domain
 	include("thf/fastcast.lua") -- sets.fastcast
 	include("thf/idle.lua") -- sets.idle
-	include("thf/magian.lua") -- sets.magian
 	include("thf/ra.lua") -- sets.ra
 	include("thf/regen.lua") -- sets.regen
 	include("thf/th.lua") -- sets.th

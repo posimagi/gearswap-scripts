@@ -122,6 +122,8 @@ function precast(spell, position)
 		if spell.english:contains("Impact") then
 			equip(sets.impact)
 		end
+	elseif spell.english:contains("Stoneskin") then
+		equip(sets.precast.stoneskin)
 	elseif spell.english:contains("Dispelga") then
 		_PREVIOUS_WEAPONS = T {
 			main = player.equipment.main

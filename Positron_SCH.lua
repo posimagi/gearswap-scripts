@@ -63,6 +63,12 @@ function get_sets()
 		include("sch/midcast-regen-duration.lua") -- sets.midcast.regen
 	end
 
+	_DRAIN_SPELLS = T {
+		"Aspir",
+		"Aspir II",
+		"Drain",
+	}
+
 	_TIER_ONE_NUKES = T {
 		"Fire",
 		"Blizzard",
@@ -129,6 +135,8 @@ function precast(spell, position)
 		equip(sets.fastcast)
 		if spell.skill == "Healing Magic" then
 			equip(sets.precast.healing)
+		elseif spell.english:contains("Stoneskin") then
+			equip(sets.precast.stoneskin)
 		end
 		if spell.type == "WhiteMagic" and buffactive_lightarts() then
 			equip(sets.precast.grimoire)
@@ -208,6 +216,8 @@ function midcast(spell)
 		equip(sets.midcast.darkmagic)
 		if spell.english:contains("Bio") then
 			equip(sets.th)
+		elseif _DRAIN_SPELLS:contains(spell.english) then
+			equip(sets.midcast.drain)
 		elseif spell.english:contains("Kaustra") then
 			equip(sets.darkarts, sets.midcast.elemental, sets.midcast.kaustra)
 			if buffactive["Klimaform"] and world.weather_element == spell.element then

@@ -28,7 +28,6 @@ function get_sets()
 	include("cor/ws.lua") -- sets.ws
 	include("cor/ws-dark.lua") -- sets.ws.dark
 	include("cor/ws-magical.lua") -- sets.ws.magical
-	include("cor/ws-magical-melee.lua") -- sets.ws.magical.melee
 	include("cor/ws-magical-ranged.lua") -- sets.ws.magical.ranged
 	include("cor/ws-multihit.lua") -- sets.ws.multihit
 	include("cor/ws-ranged.lua") -- sets.ws.ranged
@@ -135,10 +134,13 @@ function precast(spell, position)
 				equip(sets.ws.ranged)
 			end
 		elseif _MAGICAL_MELEE_WS:contains(spell.english) then
-			equip(sets.ws, sets.ws.magical.melee)
+			equip(sets.ws, sets.ws.magical)
 			obi_check(spell)
 		else
 			equip(sets.ws)
+			if _MULTI_HIT_WS:contains(spell.english) then
+				equip(sets.ws.multihit)
+			end
 		end
 		if _DARK_WS:contains(spell.english) then
 			equip(sets.ws.dark)

@@ -112,9 +112,7 @@ function precast(spell, position)
 		return
 	else
 		equip(sets.fastcast)
-		if spell.skill == "Enfeebling Magic" then
-			equip(sets.precast.enfeebling)
-		elseif spell.skill == "Enhancing Magic" then
+		if spell.skill == "Enhancing Magic" then
 			equip(sets.precast.enhancing)
 			if spell.english:contains("Stoneskin") then
 				equip(sets.precast.stoneskin)
