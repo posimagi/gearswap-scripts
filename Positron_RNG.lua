@@ -104,17 +104,17 @@ function precast(spell, position)
 
 	if spell.type == "WeaponSkill" then
 		if _RANGED_SKILLS:contains(spell.skill) then
-			ammo_check(spell)
+			if ammo_check(spell) then return end
 			equip(sets.ws.ranged)
 		else
 			equip(sets.ws)
 		end
 		if _HYBRID_WS:contains(spell.english) then
 			equip(sets.ws.magical, sets.ws.hybrid, sets.orpheus)
-			obi_check(spell)
+			obi_check(spell, sets.orpheus)
 		elseif _MAGICAL_WS:contains(spell.english) then
 			equip(sets.ws.magical, sets.orpheus)
-			obi_check(spell)
+			obi_check(spell, sets.orpheus)
 		elseif _MULTI_HIT_WS:contains(spell.english) then
 			equip(sets.ws.multihit)
 		elseif _RANGED_REPLICATING_WS:contains(spell.english) then
@@ -122,7 +122,7 @@ function precast(spell, position)
 		end
 	elseif spell.type == "JobAbility" then
 		if _AMMO_CONSUMING_ABILITIES:contains(spell.english) then
-			ammo_check(spell)
+			if ammo_check(spell) then return end
 		end
 		if spell.english:contains("Bounty Shot") then
 			equip(sets.precast.bountyshot)
@@ -140,7 +140,7 @@ function precast(spell, position)
 	elseif spell.type == "Waltz" then
 		equip(sets.precast.waltzes)
 	elseif spell.action_type == "Ranged Attack" then
-		ammo_check(spell)
+		if ammo_check(spell) then return end
 		if buffactive['Flurry'] or buffactive['Embrava'] then
 			equip(sets.precast.ra.flurry)
 		else

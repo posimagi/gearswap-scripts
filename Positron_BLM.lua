@@ -149,16 +149,16 @@ function midcast(spell)
 		if _DRAIN_SPELLS:contains(spell.english) then
 			equip(sets.midcast.drain)
 		end
-		obi_check(spell)
+		obi_check(spell, sets.midcast.elemental)
 	elseif spell.skill == "Healing Magic" then
 		equip(sets.midcast.healing)
-		obi_check(spell)
+		obi_check(spell, sets.midcast.healing)
 	elseif spell.skill == "Elemental Magic" then
 		equip(sets.midcast.elemental)
 		if _CUMULATIVE_MAGIC:contains(spell.english) then
 			equip(sets.midcast.cumulative)
 		end
-		obi_check(spell)
+		obi_check(spell, sets.midcast.elemental)
 		if spell.english:contains("Impact") then
 			equip(sets.impact)
 		elseif _ELEMENTAL_DEBUFFS:contains(spell.english) then

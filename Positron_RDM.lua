@@ -188,7 +188,7 @@ function precast(spell, position)
 		equip(sets.ws)
 		if _DARK_WS:contains(spell.name) then
 			equip(sets.ws.magical, sets.ws.dark)
-			obi_check(spell)
+			obi_check(spell, sets.ws.magical)
 		elseif _MAGICAL_WS:contains(spell.name) then
 			equip(sets.ws.magical)
 			equip(sets.orpheus)
@@ -223,6 +223,8 @@ function precast(spell, position)
 			end
 		elseif spell.skill == "Healing Magic" then
 			equip(sets.precast.healing)
+		elseif spell.english:contains("Utsusemi") then
+			equip(sets.precast.utsusemi)
 		end
 	end
 end
@@ -276,22 +278,18 @@ function midcast(spell)
 		if spell.english:contains("Bio") then
 			equip(sets.th)
 		end
-		obi_check(spell)
+		obi_check(spell, sets.midcast.darkmagic)
 	elseif spell.skill == "Healing Magic" then
 		equip(sets.midcast.healing)
-		obi_check(spell)
+		obi_check(spell, sets.midcast.healing)
 		if spell.name:contains("Cursna") then
 			equip(sets.midcast.cursna)
 		end
 	elseif spell.skill == "Elemental Magic" then
 		equip(sets.midcast.elemental)
+		obi_check(spell, sets.midcast.elemental)
 		if spell.english:contains("Impact") then
 			equip(sets.impact)
-		end
-		obi_check(spell)
-	elseif spell.type == "Ninjutsu" then
-		if spell.english:contains("Utsusemi") then
-			equip(sets.precast.utsusemi)
 		end
 	elseif spell.action_type == "Ranged Attack" then
 		equip(sets.midcast.ra)
@@ -301,7 +299,7 @@ end
 function aftercast(spell)
 	if spell.type == "Scholar" then
 		return
-	elseif spell.action_type == "Ranged Attack" then
+	elseif spell.action_type == "Ranged Attack" and player.status ~= "Engaged" then
 		equip(sets.idle, sets.precast.ra)
 	elseif player.status == "Idle" then
 		equip(sets.idle)

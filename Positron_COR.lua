@@ -46,6 +46,7 @@ function get_sets()
 
 	_DARK_WS = T {
 		"Leaden Salute",
+		"Sanguine Blade",
 	}
 
 	_MAGICAL_MELEE_WS = T {
@@ -126,16 +127,16 @@ function precast(spell, position)
 	if spell.type == "WeaponSkill" then
 		if _RANGED_SKILLS:contains(spell.skill) then
 			equip(sets.chronobullet)
-			ammo_check(spell)
+			if ammo_check(spell) then return end
 			if _MAGICAL_RANGED_WS:contains(spell.english) then
 				equip(sets.ws.magical.ranged)
-				obi_check(spell)
+				obi_check(spell, sets.ws.magical.ranged)
 			elseif _PHYSICAL_RANGED_WS:contains(spell.english) then
 				equip(sets.ws.ranged)
 			end
 		elseif _MAGICAL_MELEE_WS:contains(spell.english) then
 			equip(sets.ws, sets.ws.magical)
-			obi_check(spell)
+			obi_check(spell, sets.ws.magical)
 		else
 			equip(sets.ws)
 			if _MULTI_HIT_WS:contains(spell.english) then
@@ -149,10 +150,10 @@ function precast(spell, position)
 		equip(sets.precast.phantomroll)
 	elseif spell.type == "CorsairShot" then
 		equip(sets.precast.quickdraw)
-		obi_check(spell)
+		obi_check(spell, sets.precast.quickdraw)
 	elseif spell.type == "JobAbility" then
 		if _AMMO_CONSUMING_ABILITIES:contains(spell.english) then
-			ammo_check(spell)
+			if ammo_check(spell) then return end
 		end
 		if spell.english:contains("Double-Up") then
 			equip(sets.precast.phantomroll)
@@ -172,7 +173,7 @@ function precast(spell, position)
 		end
 	elseif spell.action_type == "Ranged Attack" then
 		equip(sets.chronobullet)
-		ammo_check(spell)
+		if ammo_check(spell) then return end
 		equip(sets.precast.ra)
 	else
 		equip(sets.fastcast)

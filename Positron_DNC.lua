@@ -123,7 +123,7 @@ end
 function precast(spell, position)
 	if ws_disengaged_check(spell) then return end
 	if ws_distance_check(spell) then return end
-	sneak_check(spell)
+	if sneak_check(spell) then return end
 	
 	if spell.type == "WeaponSkill" then
 		equip(sets.ws)
@@ -133,7 +133,7 @@ function precast(spell, position)
 			equip(sets.ws.critical)
 		elseif _MAGICAL_WS:contains(spell.name) then
 			equip(sets.ws.magical)
-			obi_check(spell)
+			obi_check(spell, sets.ws.magical)
 		elseif _MULTI_HIT_WS:contains(spell.name) then
 			equip(sets.ws.multihit)
 		end
@@ -196,17 +196,20 @@ end
 
 function aftercast(spell)
 	if player.status == "Idle" then
-		equip(sets.idle)
-		warp_autorefresh(spell)
 		if buffactive_movementspeed() then
 			sets.idle = set_combine(sets.idle, sets.movementspeed)
 		end
+		equip(sets.idle)
+		warp_autorefresh(spell)
 	elseif player.status == "Engaged" then
 		equip(sets.tp)
 		if haste_amount() == _HASTE_0 then
 			equip(sets.tp.haste0)
 		elseif haste_amount() == _HASTE_30 then
 			equip(sets.tp.haste30)
+		end
+		if buffactive_climacticflourish() then
+			equip(sets.climacticflourish)
 		end
 	end
 end
@@ -219,11 +222,14 @@ function status_change(new, old)
 		elseif haste_amount() == _HASTE_30 then
 			equip(sets.tp.haste30)
 		end
+		if buffactive_climacticflourish() then
+			equip(sets.climacticflourish)
+		end
 	elseif new == "Idle" then
-		equip(sets.idle)
 		if buffactive_movementspeed() then
 			sets.idle = set_combine(sets.idle, sets.movementspeed)
 		end
+		equip(sets.idle)
 	end
 end
 
@@ -267,6 +273,8 @@ function self_command(command)
 		if _AMINON then
 			include("dnc/idle.lua") -- sets.idle
 			include("dnc/tp.lua") -- sets.tp
+			include("dnc/tp-haste0.lua") -- sets.tp.haste0
+			include("dnc/tp-haste30.lua") -- sets.tp.haste30
 			if buffactive_movementspeed() then
 				sets.idle = set_combine(sets.idle, sets.movementspeed)
 			end

@@ -101,7 +101,10 @@ function precast(spell, position)
 		equip(sets.ws)
 		if _DARK_WS:contains(spell.english) then
 			equip(sets.ws.magical, sets.ws.dark)
-			obi_check(spell)
+			obi_check(spell, sets.ws.magical)
+		elseif _MAGICAL_WS:contains(spell.english) then
+			equip(sets.ws.magical)
+			obi_check(spell, sets.ws.magical)
 		end
 	elseif spell.type == "JobAbility" then
 		if spell.english:contains("Bolster") then
@@ -158,10 +161,10 @@ function midcast(spell)
 		equip(sets.midcast.healing)
 	elseif spell.skill == "Elemental Magic" then
 		equip(sets.midcast.elemental)
-		obi_check(spell)
+		obi_check(spell, sets.midcast.elemental)
 		if spell.english:contains("Impact") then
 			equip(sets.impact)
-		elseif world.area == "Outer Ra'Kaznar [U]" and
+		elseif world.area:contains("Outer Ra'Kaznar [U") and
 			_TIER_ONE_NUKES:contains(spell.english)
 		then
 			equip(sets.naked)
@@ -175,7 +178,7 @@ function midcast(spell)
 end
 
 function aftercast(spell)
-	if world.area == "Outer Ra'Kaznar [U]" and spell.skill == "Elemental Magic" then
+	if world.area:contains("Outer Ra'Kaznar [U") and spell.skill == "Elemental Magic" then
 		equip(sets.weapon)
 	end
 	if player.status == "Engaged" then
@@ -189,9 +192,9 @@ function aftercast(spell)
 end
 
 function status_change(new, old)
-	if player.status == "Engaged" then
+	if new == "Engaged" then
 		equip(sets.tp)
-	elseif player.status == "Idle" then
+	elseif new == "Idle" then
 		equip(sets.idle)
 	end
 end

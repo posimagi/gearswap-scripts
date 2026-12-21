@@ -10,7 +10,6 @@ function get_sets()
 
 	include("all/doom.lua") -- sets.doom
 	include("all/obi.lua") -- sets.obi
-	include("all/precast-utsusemi.lua") -- sets.precast.utsusemi
 	include("all/th.lua") -- sets.th
 
 	include("war/enmity.lua") -- sets.enmity
@@ -107,13 +106,13 @@ function precast(spell, position)
 
 	if spell.type == "WeaponSkill" then
 		equip(sets.ws)
-		if _RED_PROC_WS:contains(spell.english) then
+		if _RED_PROC_WS:contains(spell.english) and world.area:contains("Abyssea - ") then
 			equip(sets.nowsd)
 		elseif _OMEN_WS:contains(spell.english) then
 			equip(sets.nowsd)
-		elseif _MAGICAL_WS:contains(spell.name) then
+		elseif _MAGICAL_WS:contains(spell.english) or _RED_PROC_WS:contains(spell.english) then
 			equip(sets.ws.magical)
-			obi_check(spell)
+			obi_check(spell, sets.ws.magical)
 		elseif _MULTI_HIT_WS:contains(spell.english) then
 			equip(sets.ws.multihit)
 		elseif _ACCURACY_WS:contains(spell.english) then
@@ -139,11 +138,6 @@ function precast(spell, position)
 			equip(sets.precast.tomahawk)
 		elseif spell.english:contains("Warcry") then
 			equip(sets.precast.warcry)
-		end
-	elseif spell.type == "Ninjutsu" then
-		equip(sets.idle, sets.fastcast)
-		if spell.english:contains("Utsusemi") then
-			equip(sets.precast.utsusemi)
 		end
 	else
 		equip(sets.idle, sets.fastcast)

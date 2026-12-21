@@ -112,6 +112,8 @@ function get_sets()
 		"Dispelga",
 	}
 
+	_ONGO = false
+
 	_DUAL_WIELD = false
 	if _DUAL_WIELD then
 		include("brd/tp-dualwield.lua") -- sets.tp
@@ -151,7 +153,7 @@ function precast(spell, position)
 		equip(sets.ws)
 		if _MAGICAL_WS:contains(spell.english) then
 			equip(sets.ws.magical)
-			obi_check(spell)
+			obi_check(spell, sets.ws.magical)
 		end
 	elseif spell.type == "Step" then
 		equip(sets.ws.accuracy)
@@ -192,11 +194,13 @@ function midcast(spell)
 		end
 
 		-- Gear
-		if _OFFENSIVE_SONGS:contains(spell.english) then
+		if _OFFENSIVE_SONGS:contains(spell.english) or spell.english:contains("Lullaby") then
 			equip(sets.midcast.songs.offensive)
 			if spell.english:contains("Lullaby") then
 				equip(sets.midcast.lullaby)
-				equip(sets.idle, sets.enmity) -- FIXME: Ongo only!
+				if _ONGO then
+					equip(sets.idle, sets.enmity)
+				end
 			elseif spell.english:contains("Threnody") then
 				equip(sets.midcast.threnody)
 			end

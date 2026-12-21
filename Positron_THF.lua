@@ -100,7 +100,9 @@ function get_sets()
 	_TREASURE_HUNTER = "minimal"
 	if _TREASURE_HUNTER == "full" then
 		sets.tp = set_combine(sets.tp, sets.th)
-		sets.ws = set_combine(sets.ws, sets.th)
+		for slot, item in pairs(set_combine(sets.th)) do
+			sets.ws[slot] = item -- set_combine on sets.ws would drop its child sets
+		end
 		sets.ws.magical = set_combine(sets.ws.magical, sets.th)
 		sets.midcast.elemental = set_combine(sets.midcast.elemental, sets.th)
 	elseif _TREASURE_HUNTER == "minimal" then
@@ -138,7 +140,7 @@ function precast(spell, position)
 			equip(sets.ws.accuracy)
 		elseif _MAGICAL_WS:contains(spell.name) then
 			equip(sets.ws.magical)
-			obi_check(spell)
+			obi_check(spell, sets.ws.magical)
 		elseif _MULTI_HIT_WS:contains(spell.name) then
 			equip(sets.ws.multihit)
 		end
@@ -235,6 +237,12 @@ function buff_change(name, gain, buff_details)
 		else
 			if player.status == "Engaged" then
 				equip(sets.tp)
+				if buffactive_conspirator() then
+					equip(sets.conspirator)
+				end
+				if buffactive_elvorseal() then
+					equip(sets.domain)
+				end
 			elseif player.status == "Idle" then
 				equip(sets.idle)
 			end
@@ -245,7 +253,11 @@ function buff_change(name, gain, buff_details)
 		end
 	elseif name == "Elvorseal" then
 		if not gain then
-			equip(sets.idle)
+			if player.status == "Engaged" then
+				equip(sets.tp)
+			else
+				equip(sets.idle)
+			end
 		end
 	end
 end

@@ -84,7 +84,7 @@ function precast(spell, position)
 		equip(sets.ws)
 		if _DARK_WS:contains(spell.english) then
 			equip(sets.ws.dark)
-			obi_check(spell)
+			obi_check(spell, sets.ws.dark)
 		end
 	end
 end
@@ -113,7 +113,8 @@ function pet_midcast(spell)
 end
 
 function aftercast(spell)
-	if spell.type ~= "BloodPactRage" and spell.type ~= "BloodPactWard" then
+	-- A completed blood pact is handled by pet_aftercast instead.
+	if spell.interrupted or (spell.type ~= "BloodPactRage" and spell.type ~= "BloodPactWard") then
 		if player.status == "Idle" then
 			equip(sets.idle)
 		elseif player.status == "Engaged" then

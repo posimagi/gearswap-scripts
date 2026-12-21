@@ -35,6 +35,7 @@ function get_sets()
 	include("whm/ws-clubskill.lua") -- sets.ws.clubskill
 	include("whm/ws-dark.lua") -- sets.ws.dark
 	include("whm/ws-hp.lua") -- sets.ws.hp
+	include("whm/ws-magical.lua") -- sets.ws.magical
 	include("whm/ws-multihit.lua") -- sets.ws.multihit
 
 	include("whm/precast-benediction.lua") -- sets.precast.benediction
@@ -171,12 +172,12 @@ function precast(spell, position)
 		equip(sets.ws)
 		if _DARK_WS:contains(spell.name) then
 			equip(sets.ws.dark)
-			obi_check(spell)
+			obi_check(spell, sets.ws.dark)
 		elseif _ACCURACY_WS:contains(spell.name) then
 			equip(sets.ws.accuracy)
 		elseif _MAGICAL_WS:contains(spell.name) then
 			equip(sets.ws.magical)
-			obi_check(spell)
+			obi_check(spell, sets.ws.magical)
 		elseif _MULTI_HIT_WS:contains(spell.name) then
 			equip(sets.ws.multihit)
 		elseif _MOONLIGHT:contains(spell.english) then
@@ -211,7 +212,7 @@ function midcast(spell)
 		equip(sets.idle, sets.dt, sets.midcast.healing)
 		if spell.english:contains("Curaga") or spell.english:contains("Cura") then
 			equip(sets.midcast.curaga)
-			obi_check(spell)
+			obi_check(spell, sets.midcast.healing)
 		elseif _STATUSREMOVAL:contains(spell.name) then
 			equip(sets.midcast.statusremoval)
 			if spell.name:contains("Cursna") then
@@ -221,7 +222,7 @@ function midcast(spell)
 				equip(sets.divinecaress)
 			end
 		else
-			obi_check(spell)
+			obi_check(spell, sets.midcast.healing)
 		end
 	elseif spell.skill == "Enfeebling Magic" then
 		equip(sets.idle, sets.dt, sets.midcast.enfeebling)
@@ -252,10 +253,10 @@ function midcast(spell)
 		equip(sets.idle, sets.dt, sets.midcast.enfeebling, sets.midcast.divine)
 		if spell.english:contains("Holy") then
 			equip(sets.midcast.elemental, sets.midcast.holy)
-			obi_check(spell)
+			obi_check(spell, sets.midcast.elemental)
 		elseif spell.english:contains("Banish") then
 			equip(sets.midcast.elemental, sets.midcast.banish)
-			obi_check(spell)
+			obi_check(spell, sets.midcast.elemental)
 		end
 	elseif spell.skill == "Dark Magic" then
 		equip(sets.idle, sets.dt, sets.midcast.enfeebling)

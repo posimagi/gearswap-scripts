@@ -87,7 +87,7 @@ function precast(spell, position)
 		equip(sets.ws)
 		if _MAGICAL_WS:contains(spell.name) then
 			equip(sets.ws.magical)
-			obi_check(spell)
+			obi_check(spell, sets.ws.magical)
 		elseif _MULTI_HIT_WS:contains(spell.name) then
 			equip(sets.ws.multihit)
 		end
@@ -108,6 +108,7 @@ function precast(spell, position)
 			equip(sets.precast.weaponbash)
 		end
 	elseif spell.skill == "Elemental Magic" then
+		equip(sets.fastcast)
 		if spell.english:contains("Impact") then
 			equip(sets.impact)
 		end
@@ -129,7 +130,7 @@ function midcast(spell)
 		end
 	elseif spell.skill == "Elemental Magic" then
 		equip(sets.midcast.elemental)
-		obi_check(spell)
+		obi_check(spell, sets.midcast.elemental)
 		if spell.english:contains("Impact") then
 			equip(sets.midcast.occultacumen, sets.impact)
 		end

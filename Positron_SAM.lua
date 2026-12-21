@@ -83,19 +83,19 @@ function precast(spell, position)
 	end
 
 	if spell.type == "WeaponSkill" then
+		if _RANGED_WS:contains(spell.english) and ammo_check(spell) then return end
 		equip(sets.ws)
 		if _MULTI_HIT_WS:contains(spell.english) then
 			equip(sets.ws.multihit)
 		elseif _MAGICAL_WS:contains(spell.english) then
 			equip(sets.ws.magical)
-			obi_check(spell)
+			obi_check(spell, sets.ws.magical)
 		elseif _HYBRID_WS:contains(spell.english) then
 			equip(sets.ws.hybrid)
-			obi_check(spell)
+			obi_check(spell, sets.ws.hybrid)
 		elseif _ACCURACY_WS:contains(spell.english) then
 			equip(sets.ws.accuracy)
 		elseif _RANGED_WS:contains(spell.english) then
-			ammo_check(spell)
 			equip(sets.ws.ranged)
 		end
 		if buffactive["Meikyo Shisui"] then
@@ -112,7 +112,7 @@ function precast(spell, position)
 			equip(sets.precast.shikikoyo)
 		end
 	elseif spell.action_type == "Ranged Attack" then
-		ammo_check(spell)
+		if ammo_check(spell) then return end
 		equip(sets.precast.ra)
 	end
 end

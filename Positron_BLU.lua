@@ -13,8 +13,6 @@ function get_sets()
 	include("all/quickmagic.lua") -- sets.quickmagic
 	include("all/th.lua") -- sets.th
 
-	include("all/precast-stoneskin.lua") -- sets.precast.stoneskin
-
 	include("all/midcast-aquaveil.lua") -- sets.midcast.aquaveil
 	include("all/midcast-darkness.lua") -- sets.midcast.darkness
 	include("all/midcast-earth.lua") -- sets.midcast.earth
@@ -95,9 +93,6 @@ function precast(spell, position)
 		end
 	else
 		equip(sets.fastcast)
-		if spell.english:contains("Stoneskin") then
-			equip(sets.precast.stoneskin)
-		end
 	end
 end
 
@@ -131,7 +126,7 @@ function midcast(spell)
 			elseif spell.english:contains("Entomb") then
 				equip(sets.midcast.earth)
 			end
-			obi_check(spell)
+			obi_check(spell, sets.midcast.elemental)
 		end
 		if buffactive["Diffusion"] then
 			equip(sets.precast.diffusion)

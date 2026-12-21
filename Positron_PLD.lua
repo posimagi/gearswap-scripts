@@ -59,7 +59,7 @@ function precast(spell, position)
 		equip(sets.ws)
 		if _MAGICAL_WS:contains(spell.name) then
 			equip(sets.ws.magical)
-			obi_check(spell)
+			obi_check(spell, sets.ws.magical)
 		end
 	elseif spell.type == "JobAbility" then
 		equip(sets.idle, sets.enmity, sets.precast[spell.name])
