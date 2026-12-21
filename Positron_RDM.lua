@@ -201,7 +201,7 @@ function precast(spell, position)
 		elseif _MAGICAL_WS:contains(spell.name) then
 			equip(sets.ws.magical)
 			equip(sets.orpheus)
-			-- obi_check(spell)
+			obi_check(spell)
 		elseif _MULTI_HIT_WS:contains(spell.name) then
 			equip(sets.ws.multihit)
 		end
@@ -251,7 +251,7 @@ function midcast(spell)
 		elseif _ACCURACY_SPELLS:contains(spell.name) then
 			equip(sets.midcast.enfeeblingaccuracy)
 		else
-			equip(sets.midcast.enfeeblingduration)
+			equip(sets.midcast.enfeeblingaccuracy, sets.midcast.enfeeblingduration)
 		end
 	elseif spell.skill == "Enhancing Magic" then
 		equip(sets.midcast.enhancing)
