@@ -23,6 +23,7 @@ function get_sets()
 	include("smn/ws-dark.lua") -- sets.ws.dark
 
 	include("smn/precast-bp.lua") -- sets.precast.bp
+	include("smn/precast-healing.lua") -- sets.precast.healing
 
 	include("smn/midcast-healing.lua") -- sets.midcast.healing
 	include("smn/midcast-refresh.lua") -- sets.midcast.refresh

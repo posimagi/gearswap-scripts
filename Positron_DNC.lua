@@ -10,6 +10,7 @@ function get_sets()
 	include("common/ws_distance_check.lua")
 	
 	include("all/autorefresh.lua") -- sets.autorefresh
+	include("all/obi.lua") -- sets.obi
 	include("all/th.lua") -- sets.th
 
 	include("all/precast-utsusemi.lua") -- sets.precast.utsusemi

@@ -70,7 +70,7 @@ function aftercast(spell)
 		if spell.english:contains("Impetus") or buffactive['Impetus'] then
 			equip(sets.impetus)
 		end
-		if spell.english:contains("Impetus") or buffactive['Footwork'] then
+		if spell.english:contains("Footwork") or buffactive['Footwork'] then
 			equip(sets.footwork)
 		end
 	end

@@ -12,6 +12,7 @@ function get_sets()
 	include("all/midcast-aquaveil.lua") -- sets.midcast.aquaveil
 	include("all/obi.lua") -- sets.obi
 	include("all/quickmagic.lua") -- sets.quickmagic
+	include("all/th.lua") -- sets.th
 
 	include("all/precast-enhancing.lua") -- sets.precast.enhancing
 	include("all/precast-stoneskin.lua") -- sets.precast.stoneskin
@@ -36,6 +37,7 @@ function get_sets()
 	include("blm/midcast-enhancing.lua") -- sets.midcast.enhancing
 	include("blm/midcast-elemental.lua") -- sets.midcast.elemental
 	include("blm/midcast-elementaldebuff.lua") -- sets.midcast.elementaldebuff
+	include("blm/midcast-healing.lua") -- sets.midcast.healing
 	include("blm/midcast-refresh.lua") -- sets.midcast.refresh
 
 	_CUMULATIVE_MAGIC = T {

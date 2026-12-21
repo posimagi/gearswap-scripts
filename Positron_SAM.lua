@@ -26,7 +26,7 @@ function get_sets()
 	include("sam/precast-meditate.lua") -- sets.precast.meditate
 	include("sam/precast-ra.lua") -- sets.precast.ra
 	include("sam/precast-sengikori.lua") -- sets.precast.sengikori
-	include("sam/precast-shikikoyo.lua") -- sets.precast.skikikoyo
+	include("sam/precast-shikikoyo.lua") -- sets.precast.shikikoyo
 
 	include("sam/midcast-ra.lua") -- sets.midcast.ra
 
@@ -96,7 +96,7 @@ function precast(spell, position)
 			equip(sets.ws.accuracy)
 		elseif _RANGED_WS:contains(spell.english) then
 			ammo_check(spell)
-			equip(sets.ws.ra)
+			equip(sets.ws.ranged)
 		end
 		if buffactive["Meikyo Shisui"] then
 			equip(sets.ws.meikyoshisui)

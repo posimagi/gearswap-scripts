@@ -189,9 +189,9 @@ function buff_change(name, gain, buff_details)
 	if name == "doom" then -- "doom" is explicitly lowercase
 		if gain then
 			equip(sets.doom)
-			disable("neck", "left_ring")
+			disable("neck", "right_ring")
 		else
-			enable("neck", "left_ring")
+			enable("neck", "right_ring")
 			if player.status == "Idle" then
 				equip(sets.idle)
 			elseif player.status == "Engaged" then

@@ -182,9 +182,9 @@ function midcast(spell)
 	elseif spell.english:contains("Phalanx") then
 		equip(sets.idle, sets.midcast.phalanx)
 	elseif spell.english:contains("Poisonga") then
-		equip(sets.idle, sets.th.medium)
+		equip(sets.idle, sets.th.minimal)
 	elseif spell.english:contains("Sleepga") then
-		equip(sets.idle, sets.midcast.enfeebling, sets.th.medium)
+		equip(sets.idle, sets.midcast.enfeebling, sets.th.minimal)
 	end
 end
 

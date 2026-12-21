@@ -1,3 +1,3 @@
-sets.precast.strikingflourish={
+sets.strikingflourish={
 	body="Macu. Casaque +3",
 }

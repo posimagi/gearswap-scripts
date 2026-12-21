@@ -173,12 +173,12 @@ function aftercast(spell)
 end
 
 function buff_change(name, gain, buff_details)
-	if name == "Doom" then
+	if name == "doom" then -- "doom" is explicitly lowercase
 		if gain then
 			equip(sets.doom)
-			disable("neck", "left_ring")
+			disable("neck", "right_ring")
 		else
-			enable("neck", "left_ring")
+			enable("neck", "right_ring")
 		end
 	end
 end
@@ -197,7 +197,4 @@ function status_change(new, old)
 			equip(sets.movementspeed)
 		end
 	end
-end
-
-function buff_change(name, gain, buff_details)
 end

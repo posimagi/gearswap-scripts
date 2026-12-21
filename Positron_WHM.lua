@@ -40,7 +40,7 @@ function get_sets()
 	include("whm/precast-benediction.lua") -- sets.precast.benediction
 	include("whm/precast-devotion.lua") -- sets.precast.devotion
 	include("whm/precast-healing.lua") -- sets.precast.healing
-	include("whm/precast-martyr.lua") -- sets.precast.martyt
+	include("whm/precast-martyr.lua") -- sets.precast.martyr
 
 	include("whm/midcast-aquaveil.lua") -- sets.midcast.aquaveil
 	include("whm/midcast-auspice.lua") -- sets.midcast.auspice
