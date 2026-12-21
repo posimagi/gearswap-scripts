@@ -144,6 +144,11 @@ function get_sets()
 		include("rdm/aminon/ws.lua") -- sets.ws
 	end
 
+	_OATHSWORN_BLADE = true
+	if _OATHSWORN_BLADE then
+		include("rdm/oathsworn-blade/midcast-enfeebling.lua") -- sets.midcast.enfeebling
+	end
+
 	_ONGO = false
 	if _ONGO then
 		include("rdm/ongo/tp.lua") -- sets.tp
@@ -243,6 +248,9 @@ function midcast(spell)
 			equip(sets.midcast.enfeeblingaccuracy)
 		else
 			equip(sets.midcast.enfeeblingduration)
+		end
+		if _OATHSWORN_BLADE and not spell.english:contains("Dispelga") then
+			equip(sets.midcast.enfeebling)
 		end
 	elseif spell.skill == "Enhancing Magic" then
 		equip(sets.midcast.enhancing)
