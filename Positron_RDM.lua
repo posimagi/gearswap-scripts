@@ -146,6 +146,7 @@ function get_sets()
 
 	_OATHSWORN_BLADE = true
 	if _OATHSWORN_BLADE then
+		include("rdm/oathsworn-blade/idle.lua") -- sets.idle
 		include("rdm/oathsworn-blade/midcast-enfeebling.lua") -- sets.midcast.enfeebling
 	end
 
