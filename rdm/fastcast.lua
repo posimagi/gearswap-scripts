@@ -1,7 +1,7 @@
 sets.fastcast={
 	-- ammo="Sapience Orb", -- 2%
 	head="Atrophy Chapeau +3", -- 16%
-	body={ name="Viti. Tabard +3", augments={'Enhances "Chainspell" effect',}}, -- 15%
+	body={ name="Viti. Tabard +4", augments={'Enhances "Chainspell" effect',}}, -- 15%
 	hands="Volte Gloves", -- 6%
 	legs="Volte Brais", -- 8%
 	neck="Voltsurge Torque", -- 4%
