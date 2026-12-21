@@ -191,10 +191,14 @@ function midcast(spell)
 	end
 end
 
-function aftercast(spell)
-	if spell.type == "CorsairShot" then
+function remove_special_ammo()
+	if _SPECIAL_AMMO:contains(player.equipment.ammo) then
 		equip(sets.chronobullet)
 	end
+end
+
+function aftercast(spell)
+	remove_special_ammo()
 	if player.status == "Idle" then
 		equip(sets.idle)
 		warp_autorefresh(spell)
@@ -204,6 +208,7 @@ function aftercast(spell)
 end
 
 function status_change(new, old)
+	remove_special_ammo()
 	if new == "Engaged" then
 		equip(sets.tp)
 	elseif new == "Idle" then
