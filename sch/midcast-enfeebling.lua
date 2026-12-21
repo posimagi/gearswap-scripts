@@ -1,10 +1,10 @@
 sets.midcast.enfeebling={
 	ammo="Pemphredo Tathlum",
 	head="Acad. Mortar. +4",
-	body="Acad. Gown +3",
+	body="Acad. Gown +4",
 	hands="Volte Gloves",
 	legs={ name="Chironic Hose", augments={'Mag. Acc.+22 "Mag.Atk.Bns."+22','MND+12','Mag. Acc.+10','"Mag.Atk.Bns."+1',}},
-	feet="Acad. Loafers +3",
+	feet="Acad. Loafers +4",
 	neck={ name="Argute Stole +2", augments={'Path: A',}},
 	waist={ name="Obstin. Sash", augments={'Path: A',}},
 	left_ear="Regal Earring",

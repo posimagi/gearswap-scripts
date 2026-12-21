@@ -1,10 +1,10 @@
 sets.midcast.darkmagic={
     ammo="Pemphredo Tathlum",
     head="Acad. Mortar. +4",
-    body="Acad. Gown +3",
+    body="Acad. Gown +4",
     hands="Arbatel Bracers +3",
     legs={ name="Peda. Pants +3", augments={'Enhances "Tabula Rasa" effect',}},
-    feet="Acad. Loafers +3",
+    feet="Acad. Loafers +4",
     neck="Erra Pendant",
     waist={ name="Obstin. Sash", augments={'Path: A',}},
     left_ear="Regal Earring",

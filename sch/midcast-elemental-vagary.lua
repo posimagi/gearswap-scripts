@@ -1,10 +1,10 @@
 sets.midcast.elemental.vagary={
 	ammo="Staunch Tathlum +1",
 	head=empty,
-	body="Acad. Gown +3",
+	body="Acad. Gown +4",
 	hands=empty,
 	legs=empty,
-	feet="Acad. Loafers +3",
+	feet="Acad. Loafers +4",
 	neck={ name="Loricate Torque +1", augments={'Path: A',}},
 	waist="Carrier's Sash",
 	left_ear="Etiolation Earring",
