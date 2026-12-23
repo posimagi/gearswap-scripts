@@ -151,6 +151,7 @@ function get_sets()
 		include("rdm/oathsworn-blade/midcast-enfeeblingduration.lua") -- sets.midcast.enfeeblingduration
 		include("rdm/oathsworn-blade/midcast-enfeeblingimmunobreak.lua") -- sets.midcast.enfeeblingimmunobreak
 		include("rdm/oathsworn-blade/midcast-enfeeblingpotency.lua") -- sets.midcast.enfeeblingpotency
+		include("rdm/oathsworn-blade/tp.lua") -- sets.tp
 	end
 
 	_ONGO = false
