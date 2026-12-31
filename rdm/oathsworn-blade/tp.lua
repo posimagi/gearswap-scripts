@@ -1,5 +1,6 @@
 sets.tp={
-	main={ name="Crocea Mors", augments={'Path: C',}},
+	main="Naegling",
+    sub="Genmei Shield",
 	ammo={ name="Coiste Bodhar", augments={'Path: A',}},
 	head={ name="Bunzi's Hat", augments={'Path: A',}},
 	body="Malignance Tabard",

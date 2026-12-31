@@ -1,5 +1,6 @@
 sets.idle={
 	main={ name="Crocea Mors", augments={'Path: C',}},
+	sub="Ammurapi Shield",
 	ammo="Homiliary",
 	head={ name="Viti. Chapeau +4", augments={'Enfeebling Magic duration','Magic Accuracy',}},
 	body="Lethargy Sayon +3",
