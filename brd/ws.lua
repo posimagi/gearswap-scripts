@@ -9,7 +9,7 @@ sets.ws={
 	-- neck="Bathy Choker +1",
 	waist={ name="Kentarch Belt +1", augments={'Path: A',}},
 	left_ear={ name="Moonshade Earring", augments={'Accuracy+4','TP Bonus +250',}},
-	right_ear="Fili Earring +2",
+	right_ear="Hoxne Earring",
 	left_ring="Epaminondas's Ring",
 	-- left_ring="Chirich Ring +1",
 	right_ring="Ephramad's Ring",

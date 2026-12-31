@@ -7,7 +7,7 @@ sets.ws={
     feet={ name="Nyame Sollerets", augments={'Path: B',}},
     neck="Fotia Gorget",
     waist="Fotia Belt",
-    left_ear="Sherida Earring",
+    left_ear="Hoxne Earring",
     right_ear="Nukumi Earring +2",
     left_ring="Epaminondas's Ring",
     right_ring="Ephramad's Ring",

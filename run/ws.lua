@@ -8,7 +8,7 @@ sets.ws={
 	neck="Rep. Plat. Medal",
 	waist={ name="Sailfi Belt +1", augments={'Path: A',}},
 	left_ear={ name="Moonshade Earring", augments={'Accuracy+4','TP Bonus +250',}},
-	right_ear="Odr Earring",
+	right_ear="Hoxne Earring",
 	left_ring="Niqmaddu Ring",
 	right_ring="Ephramad's Ring",
 }

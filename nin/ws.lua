@@ -8,7 +8,7 @@ sets.ws={
 	neck={ name="Ninja Nodowa +2", augments={'Path: A',}},
 	waist="Grunfeld Rope",
 	left_ear={ name="Moonshade Earring", augments={'Accuracy+4','TP Bonus +250',}},
-	right_ear="Ishvara Earring",
+	right_ear="Hoxne Earring",
 	left_ring="Epaminondas's Ring",
 	right_ring="Ephramad's Ring",
 	back={ name="Andartia's Mantle", augments={'DEX+20','Accuracy+20 Attack+20','DEX+10','"Fast Cast"+10','Spell interruption rate down-10%',}},

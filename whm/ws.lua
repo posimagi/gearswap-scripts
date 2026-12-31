@@ -9,7 +9,7 @@ sets.ws={
 	neck="Rep. Plat. Medal",
 	waist="Luminary Sash",
 	left_ear={ name="Moonshade Earring", augments={'Accuracy+4','TP Bonus +250',}},
-	right_ear="Ishvara Earring",
+	right_ear="Hoxne Earring",
 	left_ring="Epaminondas's Ring",
 	right_ring="Ephramad's Ring",
 	back={ name="Alaunus's Cape", augments={'MND+20','Accuracy+20 Attack+20','MND+10','Weapon skill damage +10%',}},

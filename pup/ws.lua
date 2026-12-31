@@ -7,7 +7,7 @@ sets.ws={
 	neck="Fotia Gorget",
 	waist="Moonbow Belt +1",
 	left_ear={ name="Schere Earring", augments={'Path: A',}},
-	right_ear="Kara. Earring +2",
+	right_ear="Hoxne Earring",
 	left_ring="Niqmaddu Ring",
 	right_ring="Ephramad's Ring",
 	back="Null Shawl",
